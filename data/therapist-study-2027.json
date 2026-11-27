@@ -1,0 +1,119 @@
+{
+  "title": "The 2027 State of Private Practice Websites",
+  "url": "https://mirin.com/research/state-of-therapist-websites-2027",
+  "license": "CC BY 4.0",
+  "datasetWindow": "Lighthouse lab sample, Feb 28 to Oct 19, 2026",
+  "sampleSize": 170,
+  "lcpSampleSize": 169,
+  "medianMobileLcpSec": 10.35,
+  "slowMobilePct": 97,
+  "lcpTiers": {
+    "goodCount": 3,
+    "goodPct": 1.8,
+    "needsImprovementCount": 17,
+    "needsImprovementPct": 10.1,
+    "poorCount": 149,
+    "poorPct": 88.2
+  },
+  "medianPerfScore": 56,
+  "medianAccessibilityScore": 94,
+  "medianSeoScore": 92,
+  "platforms": [
+    {
+      "platform": "Squarespace",
+      "sites": 58,
+      "lcpSites": 57,
+      "medianPerfScore": 47,
+      "medianMobileLcpSec": 13.92,
+      "slowMobileCount": 57,
+      "slowMobilePct": 100
+    },
+    {
+      "platform": "WordPress",
+      "sites": 37,
+      "lcpSites": 37,
+      "medianPerfScore": 56,
+      "medianMobileLcpSec": 9.41,
+      "slowMobileCount": 37,
+      "slowMobilePct": 100
+    },
+    {
+      "platform": "Wix",
+      "sites": 28,
+      "lcpSites": 28,
+      "medianPerfScore": 67.5,
+      "medianMobileLcpSec": 6.59,
+      "slowMobileCount": 28,
+      "slowMobilePct": 100
+    },
+    {
+      "platform": "Unknown",
+      "sites": 21,
+      "lcpSites": 21,
+      "medianPerfScore": 68,
+      "medianMobileLcpSec": 4.69,
+      "slowMobileCount": 20,
+      "slowMobilePct": 95.2
+    },
+    {
+      "platform": "Custom",
+      "sites": 16,
+      "lcpSites": 16,
+      "medianPerfScore": 67,
+      "medianMobileLcpSec": 6.61,
+      "slowMobileCount": 13,
+      "slowMobilePct": 81.2
+    },
+    {
+      "platform": "Other",
+      "sites": 10,
+      "lcpSites": 10,
+      "medianPerfScore": 63.5,
+      "medianMobileLcpSec": 5.03,
+      "slowMobileCount": 9,
+      "slowMobilePct": 90
+    }
+  ],
+  "checks": [
+    {
+      "key": "loads_fast",
+      "label": "Loads fast",
+      "rule": "Lab LCP <= 4.0s and total payload <= 5 MB",
+      "sampleSize": 170,
+      "passPct": 11.2,
+      "failPct": 88.8
+    },
+    {
+      "key": "optimized_for_mobile",
+      "label": "Mobile experience",
+      "rule": "Lab LCP <= 2.5s (or visual mobile score >= 75 with LCP <= 6.0s when review ran)",
+      "sampleSize": 170,
+      "passPct": 12.4,
+      "failPct": 87.6
+    },
+    {
+      "key": "easy_to_read",
+      "label": "Easy to read",
+      "rule": "Passes Lighthouse color-contrast and font-size audits",
+      "sampleSize": 169,
+      "passPct": 43.8,
+      "failPct": 56.2
+    },
+    {
+      "key": "found_on_google",
+      "label": "Found on Google",
+      "rule": "Passes Lighthouse meta-description and is-crawlable audits",
+      "sampleSize": 170,
+      "passPct": 90.6,
+      "failPct": 9.4
+    },
+    {
+      "key": "secure_https",
+      "label": "Secure HTTPS",
+      "rule": "Passes Lighthouse is-on-https audit (subset where field was captured)",
+      "sampleSize": 140,
+      "passPct": 96.4,
+      "failPct": 3.6
+    }
+  ]
+}

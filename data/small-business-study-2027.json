@@ -1,0 +1,232 @@
+{
+  "title": "2027 Small Business Website Speed Benchmark",
+  "url": "https://mirin.com/research/small-business-website-speed-benchmark-2027",
+  "license": "CC BY 4.0",
+  "datasetWindow": "Lighthouse lab sample, Jan 31 to Nov 25, 2026",
+  "sampleSize": 692,
+  "lcpSampleSize": 686,
+  "medianMobileLcpSec": 8.13,
+  "slowMobilePct": 92.9,
+  "lcpTiers": {
+    "goodCount": 24,
+    "goodPct": 3.5,
+    "needsImprovementCount": 88,
+    "needsImprovementPct": 12.8,
+    "poorCount": 574,
+    "poorPct": 83.7
+  },
+  "medianPerfScore": 57,
+  "medianAccessibilityScore": 91.5,
+  "medianSeoScore": 92,
+  "platforms": [
+    {
+      "platform": "Unknown",
+      "sites": 342,
+      "lcpSites": 338,
+      "medianPerfScore": 61,
+      "medianMobileLcpSec": 7.36,
+      "slowMobileCount": 305,
+      "slowMobilePct": 90.2
+    },
+    {
+      "platform": "WordPress",
+      "sites": 135,
+      "lcpSites": 135,
+      "medianPerfScore": 59,
+      "medianMobileLcpSec": 8.48,
+      "slowMobileCount": 125,
+      "slowMobilePct": 92.6
+    },
+    {
+      "platform": "Squarespace",
+      "sites": 86,
+      "lcpSites": 84,
+      "medianPerfScore": 47,
+      "medianMobileLcpSec": 14,
+      "slowMobileCount": 84,
+      "slowMobilePct": 100
+    },
+    {
+      "platform": "Wix",
+      "sites": 58,
+      "lcpSites": 58,
+      "medianPerfScore": 63.5,
+      "medianMobileLcpSec": 6.54,
+      "slowMobileCount": 57,
+      "slowMobilePct": 98.3
+    },
+    {
+      "platform": "Custom",
+      "sites": 30,
+      "lcpSites": 30,
+      "medianPerfScore": 64.5,
+      "medianMobileLcpSec": 8.64,
+      "slowMobileCount": 27,
+      "slowMobilePct": 90
+    },
+    {
+      "platform": "Shopify",
+      "sites": 25,
+      "lcpSites": 25,
+      "medianPerfScore": 62,
+      "medianMobileLcpSec": 6.16,
+      "slowMobileCount": 24,
+      "slowMobilePct": 96
+    },
+    {
+      "platform": "Other",
+      "sites": 16,
+      "lcpSites": 16,
+      "medianPerfScore": 63.5,
+      "medianMobileLcpSec": 5.69,
+      "slowMobileCount": 15,
+      "slowMobilePct": 93.8
+    }
+  ],
+  "checks": [
+    {
+      "key": "optimized_for_mobile",
+      "label": "Mobile experience",
+      "rule": "Lab LCP <= 2.5s (or visual mobile score >= 75 with LCP <= 6.0s when review ran)",
+      "sampleSize": 689,
+      "passPct": 7.5,
+      "failPct": 92.5
+    },
+    {
+      "key": "loads_fast",
+      "label": "Loads fast",
+      "rule": "Lab LCP <= 4.0s and total payload <= 5 MB",
+      "sampleSize": 689,
+      "passPct": 16.4,
+      "failPct": 83.6
+    },
+    {
+      "key": "easy_to_read",
+      "label": "Easy to read",
+      "rule": "Passes Lighthouse color-contrast and font-size audits",
+      "sampleSize": 688,
+      "passPct": 41.7,
+      "failPct": 58.3
+    },
+    {
+      "key": "found_on_google",
+      "label": "Found on Google",
+      "rule": "Passes Lighthouse meta-description and is-crawlable audits",
+      "sampleSize": 692,
+      "passPct": 83.5,
+      "failPct": 16.5
+    },
+    {
+      "key": "secure_https",
+      "label": "Secure HTTPS",
+      "rule": "Passes Lighthouse is-on-https audit (subset where field was captured)",
+      "sampleSize": 216,
+      "passPct": 96.3,
+      "failPct": 3.7
+    }
+  ],
+  "crossIndustry": [
+    {
+      "key": "therapist",
+      "label": "Private-practice therapists",
+      "sites": 170,
+      "lcpSites": 169,
+      "medianPerfScore": 56,
+      "p25PerfScore": 47,
+      "p75PerfScore": 68,
+      "medianAccessibilityScore": 94,
+      "medianSeoScore": 92,
+      "medianMobileLcpSec": 10.35,
+      "slowMobilePct": 97,
+      "goodLcpPct": 1.8,
+      "needsImprovementLcpPct": 10.1,
+      "poorLcpPct": 88.2,
+      "readabilityFailPct": 56.2
+    },
+    {
+      "key": "contractor",
+      "label": "Home services & contractors",
+      "sites": 43,
+      "lcpSites": 43,
+      "medianPerfScore": 60,
+      "p25PerfScore": 52,
+      "p75PerfScore": 68.5,
+      "medianAccessibilityScore": 90,
+      "medianSeoScore": 92,
+      "medianMobileLcpSec": 10.25,
+      "slowMobilePct": 90.7,
+      "goodLcpPct": 4.7,
+      "needsImprovementLcpPct": 9.3,
+      "poorLcpPct": 86,
+      "readabilityFailPct": 72.1
+    },
+    {
+      "key": "ecommerce",
+      "label": "Ecommerce & retail",
+      "sites": 64,
+      "lcpSites": 64,
+      "medianPerfScore": 57,
+      "p25PerfScore": 47,
+      "p75PerfScore": 67,
+      "medianAccessibilityScore": 90.5,
+      "medianSeoScore": 92,
+      "medianMobileLcpSec": 8.21,
+      "slowMobilePct": 95.3,
+      "goodLcpPct": 1.6,
+      "needsImprovementLcpPct": 10.9,
+      "poorLcpPct": 87.5,
+      "readabilityFailPct": 64.1
+    },
+    {
+      "key": "all",
+      "label": "Full benchmark sample",
+      "sites": 692,
+      "lcpSites": 686,
+      "medianPerfScore": 57,
+      "p25PerfScore": 48,
+      "p75PerfScore": 70,
+      "medianAccessibilityScore": 91.5,
+      "medianSeoScore": 92,
+      "medianMobileLcpSec": 8.13,
+      "slowMobilePct": 92.9,
+      "goodLcpPct": 3.5,
+      "needsImprovementLcpPct": 12.8,
+      "poorLcpPct": 83.7,
+      "readabilityFailPct": 58.3
+    },
+    {
+      "key": "photographer",
+      "label": "Photographers & studios",
+      "sites": 16,
+      "lcpSites": 15,
+      "medianPerfScore": 59,
+      "p25PerfScore": 53,
+      "p75PerfScore": 67,
+      "medianAccessibilityScore": 94.5,
+      "medianSeoScore": 100,
+      "medianMobileLcpSec": 6.24,
+      "slowMobilePct": 100,
+      "goodLcpPct": 0,
+      "needsImprovementLcpPct": 20,
+      "poorLcpPct": 80,
+      "readabilityFailPct": 18.8
+    },
+    {
+      "key": "coach",
+      "label": "Coaches & consultants",
+      "sites": 17,
+      "lcpSites": 17,
+      "medianPerfScore": 60,
+      "p25PerfScore": 45,
+      "p75PerfScore": 67,
+      "medianAccessibilityScore": 95,
+      "medianSeoScore": 100,
+      "medianMobileLcpSec": 5.91,
+      "slowMobilePct": 82.4,
+      "goodLcpPct": 5.9,
+      "needsImprovementLcpPct": 23.5,
+      "poorLcpPct": 70.6,
+      "readabilityFailPct": 47.1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+key,label,rule,sampleSize,passPct,failPct
+"loads_fast","Loads fast","Lab LCP <= 4.0s and total payload <= 5 MB",170,11.2,88.8
+"optimized_for_mobile","Mobile experience","Lab LCP <= 2.5s (or visual mobile score >= 75 with LCP <= 6.0s when review ran)",170,12.4,87.6
+"easy_to_read","Easy to read","Passes Lighthouse color-contrast and font-size audits",169,43.8,56.2
+"found_on_google","Found on Google","Passes Lighthouse meta-description and is-crawlable audits",170,90.6,9.4
+"secure_https","Secure HTTPS","Passes Lighthouse is-on-https audit (subset where field was captured)",140,96.4,3.6

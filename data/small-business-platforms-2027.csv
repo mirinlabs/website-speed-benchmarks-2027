@@ -1,0 +1,8 @@
+platform,sites,lcpSites,medianPerfScore,medianMobileLcpSec,slowMobileCount,slowMobilePct
+"Unknown",342,338,61,7.36,305,90.2
+"WordPress",135,135,59,8.48,125,92.6
+"Squarespace",86,84,47,14,84,100
+"Wix",58,58,63.5,6.54,57,98.3
+"Custom",30,30,64.5,8.64,27,90
+"Shopify",25,25,62,6.16,24,96
+"Other",16,16,63.5,5.69,15,93.8

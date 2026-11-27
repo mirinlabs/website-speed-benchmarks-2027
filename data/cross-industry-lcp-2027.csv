@@ -1,0 +1,7 @@
+key,label,sites,lcpSites,medianPerfScore,p25PerfScore,p75PerfScore,medianAccessibilityScore,medianSeoScore,medianMobileLcpSec,slowMobilePct,goodLcpPct,needsImprovementLcpPct,poorLcpPct,readabilityFailPct
+"therapist","Private-practice therapists",170,169,56,47,68,94,92,10.35,97,1.8,10.1,88.2,56.2
+"contractor","Home services & contractors",43,43,60,52,68.5,90,92,10.25,90.7,4.7,9.3,86,72.1
+"ecommerce","Ecommerce & retail",64,64,57,47,67,90.5,92,8.21,95.3,1.6,10.9,87.5,64.1
+"all","Full benchmark sample",692,686,57,48,70,91.5,92,8.13,92.9,3.5,12.8,83.7,58.3
+"photographer","Photographers & studios",16,15,59,53,67,94.5,100,6.24,100,0,20,80,18.8
+"coach","Coaches & consultants",17,17,60,45,67,95,100,5.91,82.4,5.9,23.5,70.6,47.1
