@@ -1,27 +1,37 @@
 # 2027 Small Business & Private Practice Website Speed Benchmarks (Open Dataset)
 
-Anonymized Google Lighthouse mobile lab speed benchmarks published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
+Anonymized Google Lighthouse mobile lab speed, accessibility, readability, and crawlability benchmark datasets published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
-- **Full Interactive Reports:**
+- **Interactive Studies:**
   - [2027 Small Business Website Speed Benchmark (692 sites)](https://mirin.com/research/small-business-website-speed-benchmark-2027)
   - [The 2027 State of Private Practice Websites (170 therapist sites)](https://mirin.com/research/state-of-therapist-websites-2027)
-- **Free Diagnostic Tools:**
-  - [Therapist Website Grader](https://mirin.com/tools/therapist-website-grader) · [Contractor Website Audit](https://mirin.com/tools/contractor-website-audit) · [Med Spa Website Audit](https://mirin.com/tools/med-spa-website-audit) · [LocalBusiness Schema Generator](https://mirin.com/tools/local-business-schema-generator)
+- **Downloadable Open Data:** CSV and JSON files in [`data/`](data/) (no login, no API key, CC BY 4.0)
 
 ![2027 Small Business Speed Benchmark](https://mirin.com/research/charts/smb-speed-2027.png)
 
-## Headline Findings (692 Small-Business Websites)
+## Headline Findings
 
-| Metric | 692 Small-Business Sample | 170 Therapist Websites |
-| --- | ---: | ---: |
-| Valid Lighthouse lab mobile LCP | 686 sites | 169 sites |
-| **Median lab mobile LCP** | **8.13s** | **10.35s** |
-| **Over 3.0s mobile LCP** | **92.9%** (637 of 686) | **97.0%** (164 of 169) |
-| **Good (<= 2.5s)** | **3.5%** (24 sites) | **1.8%** (3 sites) |
-| **Poor (> 4.0s)** | **83.7%** (574 sites) | **88.2%** (149 sites) |
-| Median Lighthouse Performance | 57.0 / 100 | 56.0 / 100 |
-| Median Lighthouse Accessibility | 91.5 / 100 | 94.0 / 100 |
-| Median Lighthouse SEO | 92.0 / 100 | 92.0 / 100 |
+Across 692 unique public small-business websites audited between January 31 and November 25, 2026 (686 with valid Lighthouse mobile LCP):
+
+| Metric | 692 Small-Business Sample | 170 Therapist Websites | 43 Contractor Websites |
+| --- | ---: | ---: | ---: |
+| Valid Lighthouse lab mobile LCP | 686 sites | 169 sites | 43 sites |
+| **Median lab mobile LCP** | **8.13s** | **10.35s** | **10.25s** |
+| **Over 3.0s mobile LCP** | **92.9%** (637 of 686) | **97.0%** (164 of 169) | **90.7%** |
+| **Good (<= 2.5s)** | **3.5%** (24 sites) | **1.8%** (3 sites) | **4.7%** |
+| **Needs Improvement (2.5s–4.0s)** | **12.8%** (88 sites) | **10.1%** (17 sites) | **9.3%** |
+| **Poor (> 4.0s)** | **83.7%** (574 sites) | **88.2%** (149 sites) | **86.0%** |
+| **Readability fail (contrast/font)** | **58.3%** (n = 688) | **56.2%** (n = 169) | **72.1%** (n = 43) |
+| Median Lighthouse Performance | 57.0 / 100 | 56.0 / 100 | 60.0 / 100 |
+| Median Lighthouse Accessibility | 91.5 / 100 | 94.0 / 100 | 90.0 / 100 |
+| Median Lighthouse SEO | 92.0 / 100 | 92.0 / 100 | 92.0 / 100 |
+
+Key takeaways:
+
+- **Mobile speed cliff across builders:** Only **3.5%** (24 of 686) of sampled small-business sites met Google's 2.5s Good lab LCP threshold; **83.7%** (574 sites) exceeded 4.0s.
+- **Therapists & contractors both crossed 10 seconds:** Private-practice therapists (n = 170, **10.35s** median LCP, 97.0% over 3.0s, only 1.8% Good) and home services & contractors (n = 43, **10.25s** median LCP, 90.7% over 3.0s, 86.0% Poor) trailed coaches (5.91s) and photographers (6.24s) by roughly 4 seconds.
+- **Contractors recorded the highest readability failure rate:** **72.1%** of sampled contractor websites failed Lighthouse color-contrast and font-size audits, compared with 58.3% across the full sample and 56.2% for therapists.
+- **Builder cohort gap:** Every sampled Squarespace site with LCP data (84 of 84 overall; 57 of 57 therapist sites) loaded over 3.0s, with a **14.00s** overall median lab mobile LCP (47.0 median Lighthouse performance).
 
 ## Platform Medians (692-Site Sample, Named Cohorts n >= 10)
 
@@ -39,30 +49,44 @@ Anonymized Google Lighthouse mobile lab speed benchmarks published by **[Mirin R
 
 ## Cross-Industry Vertical Medians (n >= 15)
 
-| Industry Cohort | Sites | Median Lab Mobile LCP | Good (<= 2.5s) | Poor (> 4.0s) |
-| --- | ---: | ---: | ---: | ---: |
-| Private-practice therapists | 170 | 10.35s | 1.8% | 88.2% |
-| Home services & contractors | 43 | 10.25s | 4.7% | 86.0% |
-| Ecommerce & retail | 64 | 8.21s | 1.6% | 87.5% |
-| Full benchmark sample | 692 | 8.13s | 3.5% | 83.7% |
-| Photographers & studios | 16 | 6.24s | 0.0% | 80.0% |
-| Coaches & consultants | 17 | 5.91s | 5.9% | 70.6% |
+| Industry Cohort | Sites | Median Lab Mobile LCP | Over 3.0s | Good (<= 2.5s) | Poor (> 4.0s) | Readability Fail |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Private-practice therapists | 170 | 10.35s | 97.0% | 1.8% | 88.2% | 56.2% |
+| Home services & contractors | 43 | 10.25s | 90.7% | 4.7% | 86.0% | **72.1%** |
+| Ecommerce & retail | 64 | 8.21s | 95.3% | 1.6% | 87.5% | 64.1% |
+| Full benchmark sample | 692 | 8.13s | 92.9% | 3.5% | 83.7% | 58.3% |
+| Photographers & studios | 16 | 6.24s | 100.0% | 0.0% | 80.0% | 18.8% |
+| Coaches & consultants | 17 | 5.91s | 82.4% | 5.9% | 70.6% | 47.1% |
 
-## Files in `data/`
+## Files in `data/` & Schema
 
-- [`data/small-business-study-2027.json`](data/small-business-study-2027.json) — complete aggregated 692-site dataset
+- [`data/small-business-study-2027.json`](data/small-business-study-2027.json) — complete aggregated 692-site benchmark dataset (metadata, LCP tiers, builder cohorts, Lighthouse audit checks, methodology)
 - [`data/therapist-study-2027.json`](data/therapist-study-2027.json) — complete aggregated 170-site private-practice dataset
-- [`data/small-business-platforms-2027.csv`](data/small-business-platforms-2027.csv) — builder cohort table (692 sites)
-- [`data/therapist-platforms-2027.csv`](data/therapist-platforms-2027.csv) — builder cohort table (170 therapy sites)
-- [`data/cross-industry-lcp-2027.csv`](data/cross-industry-lcp-2027.csv) — five-vertical mobile LCP breakdown
-- [`data/small-business-checks-2027.csv`](data/small-business-checks-2027.csv) & [`data/therapist-checks-2027.csv`](data/therapist-checks-2027.csv) — Lighthouse audit pass/fail rates
+- [`data/small-business-platforms-2027.csv`](data/small-business-platforms-2027.csv) — builder cohort medians for the 692-site sample (`platform`, `sites`, `lcpSites`, `medianPerfScore`, `medianMobileLcpSec`, `slowMobileCount`, `slowMobilePct`)
+- [`data/therapist-platforms-2027.csv`](data/therapist-platforms-2027.csv) — builder cohort medians for the 170-site therapist sample (same columns)
+- [`data/cross-industry-lcp-2027.csv`](data/cross-industry-lcp-2027.csv) — five-vertical plus full-sample breakdown (`key`, `label`, `sites`, `lcpSites`, `medianPerfScore`, `p25PerfScore`, `p75PerfScore`, `medianAccessibilityScore`, `medianSeoScore`, `medianMobileLcpSec`, `slowMobilePct`, `goodLcpPct`, `needsImprovementLcpPct`, `poorLcpPct`, `readabilityFailPct`)
+- [`data/small-business-checks-2027.csv`](data/small-business-checks-2027.csv) & [`data/therapist-checks-2027.csv`](data/therapist-checks-2027.csv) — pass/fail rates for Lighthouse speed, mobile, readability, crawlability, and HTTPS audits (`key`, `label`, `rule`, `sampleSize`, `passPct`, `failPct`)
 
-## Methodology & Privacy
+Embeddable chart PNGs (1200x630, CC BY 4.0): [`smb-speed-2027.png`](https://mirin.com/research/charts/smb-speed-2027.png) · [`smb-verticals-2027.png`](https://mirin.com/research/charts/smb-verticals-2027.png) · [`therapist-speed-2027.png`](https://mirin.com/research/charts/therapist-speed-2027.png) · [`therapist-platforms-2027.png`](https://mirin.com/research/charts/therapist-platforms-2027.png)
 
-- Every domain, URL, business name, and contact detail is stripped before aggregation.
-- Deduplicated to one record per unique public hostname (latest completed evaluation).
-- Single-run automated Google Lighthouse mobile lab evaluations (throttled mobile simulation), not 28-day Chrome UX Report (CrUX) real-user field Core Web Vitals.
-- Minimum cohort floor of 10 unique domains per named builder and 15 per named industry.
+## Methodology, Privacy & Limitations
+
+- **Anonymization & deduplication:** Every domain, URL, business name, and contact detail is stripped before aggregation. Each unique public hostname is counted once (latest completed evaluation), excluding internal test domains, directory profiles, sales outreach runs, and non-public hosts.
+- **LCP source:** All 686 small-business (and 169 therapist) LCP measurements come directly from Google Lighthouse's `largest-contentful-paint` audit (zero browser-navigation fallbacks). On transient mobile API errors, the pipeline can retry using Lighthouse desktop strategy.
+- **Cohort floors:** Minimum cohort floor of 10 unique domains per named builder (smaller platforms folded into `Other`) and 15 per named industry.
+- **Important caveats:**
+  1. *Lab vs. field data:* Single-run Lighthouse lab runs simulate throttled mobile devices and are stricter than Google's 28-day Chrome UX Report (CrUX) real-user field Core Web Vitals (LCP, INP, CLS), where pass rates are typically higher.
+  2. *Sampling bias:* Benchmarks draw from businesses that ran a free website audit rather than a random census of all small businesses, which may skew toward owners already evaluating a redesign or speed improvement.
+
+## Companion Free Browser Tools & Auditors
+
+All tools at **[mirin.com/tools](https://mirin.com/tools)** are free to use without an account:
+
+- **Structured Data & Local SEO:** [LocalBusiness JSON-LD Schema Generator](https://mirin.com/tools/local-business-schema-generator) (100% browser-local JSON-LD builder with service areas, hours, booking actions, and `sameAs` links)
+- **Med Spa & Aesthetics:** [Med Spa Treatment Menu & Pricing Builder](https://mirin.com/tools/med-spa-menu-generator) (mobile-ready HTML menu + `OfferCatalog` JSON-LD) · [Med Spa Website Audit](https://mirin.com/tools/med-spa-website-audit)
+- **Home Services & Contractors:** [Contractor Website Audit](https://mirin.com/tools/contractor-website-audit)
+- **Private-Practice Therapists:** [Therapist Website Grader](https://mirin.com/tools/therapist-website-grader) · [Good Faith Estimate Generator](https://mirin.com/tools/good-faith-estimate-generator) (No Surprises Act plain-text & HTML notice) · [Therapist Website Bio Generator](https://mirin.com/tools/therapist-bio-generator)
+- **Planning & Migration:** [3-Year Website Cost Calculator](https://mirin.com/tools/website-cost-calculator) · [Website Switch & SEO Checklist](https://mirin.com/tools/website-switch-checklist)
 
 ## Citation (CC BY 4.0)
 
