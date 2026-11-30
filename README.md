@@ -1,5 +1,7 @@
 # 2027 Small Business & Private Practice Website Speed Benchmarks (Open Dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695956.svg)](https://doi.org/10.5281/zenodo.24695956)
+
 Anonymized Google Lighthouse mobile lab speed, accessibility, readability, and crawlability benchmark datasets published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
 - **Interactive Studies:**
