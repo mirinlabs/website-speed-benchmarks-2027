@@ -1,6 +1,6 @@
 # Website Speed by Industry & Therapy Mobile Benchmarks (Open Dataset)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695956.svg)](https://doi.org/10.5281/zenodo.24695956)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24695956.svg)](https://doi.org/10.5281/zenodo.24695956) · [Figshare Mirror (`10.6084/m9.figshare.35165569`)](https://doi.org/10.6084/m9.figshare.35165569)
 
 Anonymized Google Lighthouse mobile lab speed, accessibility, readability, and crawlability benchmark datasets published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
