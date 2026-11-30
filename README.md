@@ -5,6 +5,7 @@ Anonymized Google Lighthouse mobile lab speed, accessibility, readability, and c
 - **Interactive Studies:**
   - [2027 Small Business Website Speed Benchmark (692 sites)](https://mirin.com/research/small-business-website-speed-benchmark-2027)
   - [The 2027 State of Private Practice Websites (170 therapist sites)](https://mirin.com/research/state-of-therapist-websites-2027)
+  - [The 2027 Local Business AI Search Readiness Census (1,063 sites)](https://mirin.com/research/local-business-ai-search-readability-2027) ([open dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027))
 - **Downloadable Open Data:** CSV and JSON files in [`data/`](data/) (no login, no API key, CC BY 4.0)
 
 ![2027 Small Business Speed Benchmark](https://mirin.com/research/charts/smb-speed-2027.png)
